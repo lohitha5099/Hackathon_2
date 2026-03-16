@@ -47,6 +47,40 @@ default:
 System.out.println("Invalid complaint");
 
 }
-
 }
+
+public static void showContacts()
+    {
+        System.out.println("\n===== EMERGENCY CONTACTS =====");
+
+        System.out.println("Warden Contact       : 9876543210");
+        System.out.println("Assistant Warden     : 9123456780");
+        System.out.println("Hostel Security      : 9001122334");
+        System.out.println("Campus Medical Room  : 9887766554");
+        System.out.println("Fire Emergency       : 101");
+        System.out.println("Police               : 100");
+        System.out.println("Ambulance            : 108");
+
+        System.out.println("For urgent issues contact the warden immediately.");
+
+        System.out.println("================================");
+    }
+
+    public static void showNotices()
+    {
+        System.out.println("\n===== HOSTEL RULES =====");
+
+        System.out.println("1. Hostel gates close at 10:00 PM.");
+        System.out.println("2. Mess Timings:");
+        System.out.println("   Breakfast : 7:30 AM - 9:00 AM");
+        System.out.println("   Lunch     : 12:30 PM - 2:00 PM");
+        System.out.println("   Dinner    : 7:30 PM - 9:30 PM");
+
+        System.out.println("3. Maintenance work on Saturday in Block B.");
+        
+        System.out.println("4. WiFi maintenance on Sunday from 2 PM to 4 PM.");
+
+        System.out.println("================================");
+    }
+
 }

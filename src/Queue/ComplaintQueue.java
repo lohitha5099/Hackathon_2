@@ -64,7 +64,8 @@ public class ComplaintQueue {
 
 		if(front == null)
 		{
-			front = rear = newnode;
+			front = newnode; 
+			rear = newnode;
 		}
 		else
 		{
